@@ -8,6 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o Param.zip -d .
+      - run: bash ci/prepare.sh
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
