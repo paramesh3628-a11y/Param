@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o Param1.zip -d .
+      - run: unzip -o Param(1).zip -d .
       - run: bash ci/prepare.sh
       - uses: actions/setup-java@v4
         with:
